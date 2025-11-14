@@ -44,4 +44,4 @@ Les deux interfaces ont été configurées via Netplan sans erreur.
 
 Pour dmz-srv j'ai fait une seule interface (enp0s3) configurée avec :
 
-<img width="322" height="256" alt="image" src="https://github.com/user-attachments/assets/de807343-d20b-4dd8-a46c-0200f87d5cfa" />
+<img width="319" height="112" alt="image" src="https://github.com/user-attachments/assets/8a89555b-a0b6-423d-be1d-48ab12e9236a" />
